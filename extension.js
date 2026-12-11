@@ -31,7 +31,7 @@ function activate(context) {
     fs.utimesSync(shortcutPath, now, now)
     context.globalState.update(LAST_VERSION_KEY, vscode.version)
   } catch (error) {
-    console.error(`Refresh Start Tile: could not touch ${shortcutPath}`, error)
+    console.error(`Refresh Start Menu Icon: could not touch ${shortcutPath}`, error)
   }
 }
 

@@ -1,4 +1,4 @@
-# Refresh Start Tile
+# Refresh Start Menu Icon
 
 A tiny VS Code extension for Windows that stops the VS Code Start menu tile from turning blank after an update.
 
@@ -17,4 +17,4 @@ npm run package
 npm run install-local
 ```
 
-Then restart VS Code. To remove it, uninstall "Refresh Start Tile" from the Extensions view.
+Then restart VS Code. To remove it, uninstall "Refresh Start Menu Icon" from the Extensions view.
